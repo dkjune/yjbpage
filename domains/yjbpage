@@ -1,0 +1,8 @@
+{
+  "owner": {
+    "username": "GITHUB_USER"
+  },
+  "records": {
+    "CNAME": "CNAME_TARGET"
+  }
+}
